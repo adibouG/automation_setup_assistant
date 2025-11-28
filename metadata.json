@@ -1,0 +1,5 @@
+{
+  "name": "Advanced Configuration Editor & AI Assistant",
+  "description": "An application to load and configure complex JSON/CSV settings with an integrated Gemini-powered AI chat assistant to help with various tasks.",
+  "requestFramePermissions": []
+}
